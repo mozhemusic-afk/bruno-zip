@@ -12,7 +12,7 @@ Başlangıç noktası: `00_Audit_ve_Master_Plan.md` (belge dizini, denetim, mast
 | `05_Season_Film_Edit_Plan.md` | H |
 | `06_AI_Production_Feasibility.md` | I |
 
-V1.0 belgeleri (`../BRUNO_ZIP_S01_Mini_Seri_Senaryo.md` ve diğerleri) değiştirilmeden korunmuştur.
+V1.0 belgeleri (`../BRUNO_ZIP_S01_V1/`) değiştirilmeden korunmuştur.
 
 ## Üretim paketleri (V2.0)
 
@@ -31,4 +31,4 @@ V1.0 belgeleri (`../BRUNO_ZIP_S01_Mini_Seri_Senaryo.md` ve diğerleri) değişti
 | E09 | `PAKETLER/S01E09_GECE_HAYALETI_Uretim_Paketi_V2.md` | 5 | 2:36 | **R11, R12** |
 | E10 | `PAKETLER/S01E10_SPIRAL_Uretim_Paketi_V2.md` | 7 | 3:36 | **R11, R13, R14** |
 
-V1 paketleri (`../BRUNO_ZIP_S01E01_…`, `../BRUNO_ZIP_S01E02_…`) silinmedi.
+V1 paketleri (`../BRUNO_ZIP_S01_V1/PAKETLER/`) silinmedi.

@@ -270,6 +270,6 @@ Kod dağılımı (250 çekim): `[O]` **197** · `[T]` **41** · `[K]` **3** · `
 
 | Paket | V2.0 ile uyum | Gereken iş |
 |---|---|---|
-| `BRUNO_ZIP_S01E01_PANKEK_PROTOKOLU_Uretim_Paketi.md` | **Kısmi.** V1 yapısı (90 sn, 15×6 sn, 3 part). V2.0'da 120 sn, 4 part, hook sona taşındı, Krank fiş sahnesi değişti. | V2.0 onaylanınca paket yeniden yazılır. KF02, KF08, KF14 ve KF11-V büyük ölçüde yeniden kullanılabilir. |
-| `BRUNO_ZIP_S01E02_BUZ_GIBI_ADA_Uretim_Paketi.md` | **Yüksek.** Part 2 kilitli ve aynı. | Part 1 (kırmızı kol, kule yuvası) ve Part 3 (kol kopar, kavanoz ipucu) prompt'ları güncellenir. Kullanıcının Part 2 keyframe'leri olduğu gibi kullanılır. |
-| `BRUNO_ZIP_S01_Intro_Outro.md` | **Tam.** | Değişiklik yok. Film B'de intro soğuk açılıştan sonra gelir. |
+| `../BRUNO_ZIP_S01_V1/PAKETLER/BRUNO_ZIP_S01E01_PANKEK_PROTOKOLU_Uretim_Paketi.md` | **Kısmi.** V1 yapısı (90 sn, 15×6 sn, 3 part). V2.0'da 120 sn, 4 part, hook sona taşındı, Krank fiş sahnesi değişti. | V2.0 onaylanınca paket yeniden yazılır. KF02, KF08, KF14 ve KF11-V büyük ölçüde yeniden kullanılabilir. |
+| `../BRUNO_ZIP_S01_V1/PAKETLER/BRUNO_ZIP_S01E02_BUZ_GIBI_ADA_Uretim_Paketi.md` | **Yüksek.** Part 2 kilitli ve aynı. | Part 1 (kırmızı kol, kule yuvası) ve Part 3 (kol kopar, kavanoz ipucu) prompt'ları güncellenir. Kullanıcının Part 2 keyframe'leri olduğu gibi kullanılır. |
+| `../BRUNO_ZIP_S01_V1/BRUNO_ZIP_S01_Intro_Outro.md` | **Tam.** | Değişiklik yok. Film B'de intro soğuk açılıştan sonra gelir. |

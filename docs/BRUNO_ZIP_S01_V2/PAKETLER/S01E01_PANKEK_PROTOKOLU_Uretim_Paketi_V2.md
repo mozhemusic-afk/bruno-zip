@@ -3,7 +3,7 @@
 **Kaynaklar:** V2.0 senaryosu (`../02_Senaryo_E01-E05.md`), Spiral Mekaniği İncili, Süreklilik Kitabı, AI Fizibilite Raporu, Sanat Yönetimi (kilitler, §7 dikey, §8 HappyWan).  
 **Format:** 4 × 30 sn HappyWan partı = 120 sn gövde + 4 sn hook (gövdeden kesilir) = **02:04**. 1080p, 16:9, ses açık.  
 **Hook (EN):** *He just wanted one perfect pancake.*  
-**V1 ile ilişki:** `../../BRUNO_ZIP_S01E01_PANKEK_PROTOKOLU_Uretim_Paketi.md` (90 sn, 3 part) silinmedi. V2 120 sn ve 4 parttır. Kullanıcının V1 keyframe'lerinden **KF02 (iskele), KF08 (çak), KF14 (paylaşma) ve KF11-V (dikey martılar)** burada yeniden kullanılır; D bölümünde V2 karşılıkları belirtilmiştir.  
+**V1 ile ilişki:** `../../BRUNO_ZIP_S01_V1/PAKETLER/BRUNO_ZIP_S01E01_PANKEK_PROTOKOLU_Uretim_Paketi.md` (90 sn, 3 part) silinmedi. V2 120 sn ve 4 parttır. Kullanıcının V1 keyframe'lerinden **KF02 (iskele), KF08 (çak), KF14 (paylaşma) ve KF11-V (dikey martılar)** burada yeniden kullanılır; D bölümünde V2 karşılıkları belirtilmiştir.  
 
 ---
 

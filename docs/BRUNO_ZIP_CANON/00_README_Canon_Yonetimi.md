@@ -25,7 +25,7 @@ En üstteki kaynak geçerlidir:
 2. `../BRUNO_ZIP_MASTER_SYSTEM_PROMPT_V5.md`.
 3. Onaylı görseller (karakter sayfası, Gemi-Ev konsepti). Seri Kitabı'na göre, tasarımda görsel kazanır.
 4. Sezon belgeleri, yeniden eskiye: V4 (CANON, E04–E10) → V3 → V2 → V1.
-5. `../BRUNO_ZIP_Seri_Kitabi.md` (v1) ve `../BRUNO_ZIP_Sanat_Yonetimi.md`.
+5. `../BRUNO_ZIP_SERI/BRUNO_ZIP_Seri_Kitabi.md` (v1) ve `../BRUNO_ZIP_SERI/BRUNO_ZIP_Sanat_Yonetimi.md`.
 6. `../BRUNO_ZIP_UNIVERSE/` (K–O).
 
 ## Tespit edilen çelişkiler ve kararlar

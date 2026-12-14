@@ -969,4 +969,4 @@ Her keyframe üretiminde kontrol edilir. Video modelleri arka plandaki ayrıntı
 1. **Boy oranı: 4,4:1 (karar verildi).** Bölüm 4 ve 9'daki "Bruno, minicik Zip'in arkasına saklanır" gag'i ve Bölüm 10'daki "Bruno, Zip'i omzuna alır" anı bu oranla yazıldı. Ölçek referansı: Sanat Yönetimi D0.
 2. **Bölüm 10'daki ev görüntüleri:** Zip'in evi olarak gösterilen şehir çatıları serinin dünyasına insanları dolaylı olarak sokuyor. Görüntüde insan yok, ama 2. sezonun yönü için bilinçli bir karar gerekiyor.
 3. **Volkan kancası:** 2. sezonun ana gizemi volkan olacaksa, ortam konseptindeki volkan her bölümde arka planda görünür kalmalı.
-4. **Üretim:** Her bölüm için AZTEC 404 S02E01 yapısında (A–T) bir üretim paketi hazırlanır. Bölüm 1'in paketi: `docs/BRUNO_ZIP_S01E01_PANKEK_PROTOKOLU_Uretim_Paketi.md`.
+4. **Üretim:** Her bölüm için AZTEC 404 S02E01 yapısında (A–T) bir üretim paketi hazırlanır. Bölüm 1'in paketi: `PAKETLER/BRUNO_ZIP_S01E01_PANKEK_PROTOKOLU_Uretim_Paketi.md`.
