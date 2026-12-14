@@ -70,7 +70,7 @@
 | Başlangıç | Bitiş | Süre (sn) | Blok | Not |
 |---|---|---|---|---|
 | 00:00 | 00:04 | 4 | E01 hook (soğuk açılış) | E01 4.4'ten |
-| 00:04 | 00:19 | 15 | Intro | `BRUNO_ZIP_S01_Intro_Outro.md` |
+| 00:04 | 00:19 | 15 | Intro | `../BRUNO_ZIP_S01_V1/BRUNO_ZIP_S01_Intro_Outro.md` |
 | 00:19 | 02:19 | 120 | E01 gövde | Chapter 1 |
 | 02:19 | 02:22 | 3 | Köprü → E02 | E01 1.1 [02–05 sn] |
 | 02:22 | 03:52 | 90 | E02 gövde | Chapter 2 |

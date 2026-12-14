@@ -2,7 +2,7 @@
 
 **Belge:** Deliverable N · Alternative World Style Guide
 
-**Bağlı belgeler:** Bu rehber `BRUNO_ZIP_Sanat_Yonetimi.md`'nin (STYLE LOCK, FRAME LOCK, NEGATIVE, karakter kilitleri) **üstüne** eklenir; onu değiştirmez. Canon ve giriş-çıkış çerçeveleri Belge K §2 ve §7'dedir.
+**Bağlı belgeler:** Bu rehber `../BRUNO_ZIP_SERI/BRUNO_ZIP_Sanat_Yonetimi.md`'nin (STYLE LOCK, FRAME LOCK, NEGATIVE, karakter kilitleri) **üstüne** eklenir; onu değiştirmez. Canon ve giriş-çıkış çerçeveleri Belge K §2 ve §7'dedir.
 
 **Temel ilke:** Dünya değişir, karakter değişmez. İzleyici herhangi bir karenin 1 saniyesinde "Bu Bruno, bu Zip" diyebilmelidir.
 

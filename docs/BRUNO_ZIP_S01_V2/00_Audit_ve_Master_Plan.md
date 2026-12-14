@@ -16,7 +16,7 @@
 | 05 | `05_Season_Film_Edit_Plan.md` | H · Sezon filmi: Versiyon A ve B, döngü çözümü, dikey plan |
 | 06 | `06_AI_Production_Feasibility.md` | I · Üretim fizibilitesi, çekim çekim risk dökümü |
 
-**V1 dosyaları değiştirilmedi:** `BRUNO_ZIP_S01_Mini_Seri_Senaryo.md`, `BRUNO_ZIP_Seri_Kitabi.md`, `BRUNO_ZIP_Sanat_Yonetimi.md`, EP01 ve EP02 üretim paketleri, intro/outro belgesi.
+**V1 dosyaları değiştirilmedi:** `../BRUNO_ZIP_S01_V1/BRUNO_ZIP_S01_Mini_Seri_Senaryo.md`, `../BRUNO_ZIP_SERI/BRUNO_ZIP_Seri_Kitabi.md`, `../BRUNO_ZIP_SERI/BRUNO_ZIP_Sanat_Yonetimi.md`, EP01 ve EP02 üretim paketleri, intro/outro belgesi.
 
 ### Kaynak beyanı
 Bu revizyon şu dosyaların tam okumasına dayanır: V1 mini seri senaryosu (10 bölüm, süreklilik tablosu, kurgu planı, açık konular), Seri Kitabı, Sanat Yönetimi, EP01 ve EP02 üretim paketleri, intro/outro belgesi ve kullanıcının bu oturumda paylaştığı E02 Part 2 görselleri. Kullanıcının ürettiği video klipleri ve bu oturumda paylaşılmayan görseller incelenmedi; bunlara dayanan bir yargı yoktur.

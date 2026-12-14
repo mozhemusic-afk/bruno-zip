@@ -1,7 +1,7 @@
 # BRUNO & ZIP · SEZON 1 "SPİRAL" · V2.0 · TAM SENARYO · BÖLÜM 1–5
 
 **Belge:** D · Complete Revised Screenplay V2.0 (1/2)
-**Kaynak:** `BRUNO_ZIP_S01_Mini_Seri_Senaryo.md` (V1.0, değiştirilmedi), Seri Kitabı, Sanat Yönetimi, `01_Spiral_Mechanics_Bible.md`
+**Kaynak:** `../BRUNO_ZIP_S01_V1/BRUNO_ZIP_S01_Mini_Seri_Senaryo.md` (V1.0, değiştirilmedi), Seri Kitabı, Sanat Yönetimi, `01_Spiral_Mechanics_Bible.md`
 **Dil kuralı:** Türkçe notlar ve özetler; senaryo ve hook İngilizce. Diyalog yok, anlatıcı yok, ekran yazısı yok.
 
 ---

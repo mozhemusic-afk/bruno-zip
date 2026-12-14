@@ -3,7 +3,7 @@
 **Kaynaklar:** V2.0 senaryosu (`../02_Senaryo_E01-E05.md`), Spiral Mekaniği İncili, Süreklilik Kitabı, AI Fizibilite Raporu, Sanat Yönetimi (kilitler, §7 dikey, §8 HappyWan).  
 **Format:** 3 × 30 sn HappyWan partı = 90 sn gövde + 4 sn hook (gövdeden kesilir) = **01:34**. 1080p, 16:9, ses açık.  
 **Hook (EN):** *A raccoon tried to cool down a tropical island.*  
-**V1 ile ilişki:** `../../BRUNO_ZIP_S01E02_BUZ_GIBI_ADA_Uretim_Paketi.md` silinmedi. **Part 2 KİLİTLİDİR:** kullanıcının onaylı KF06–KF10 keyframe'leri ve V1 Part 2 prompt'u aşağıda kelimesi kelimesine aynen korunmuştur. Yalnız Part 1 ve Part 3 V2.0'a göre yeniden yazıldı.  
+**V1 ile ilişki:** `../../BRUNO_ZIP_S01_V1/PAKETLER/BRUNO_ZIP_S01E02_BUZ_GIBI_ADA_Uretim_Paketi.md` silinmedi. **Part 2 KİLİTLİDİR:** kullanıcının onaylı KF06–KF10 keyframe'leri ve V1 Part 2 prompt'u aşağıda kelimesi kelimesine aynen korunmuştur. Yalnız Part 1 ve Part 3 V2.0'a göre yeniden yazıldı.  
 
 ---
 

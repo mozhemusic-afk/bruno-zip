@@ -3,7 +3,7 @@
 **Stüdyo:** MOZHE STUDIO
 **Durum:** Geliştirme. "Bruno & Zip" bir çalışma adı (bkz. §10).
 **Görsel referanslar (onaylı):** Bruno & Zip karakter sayfası (ön + yan), Gemi-Ev ortam konsepti. Bu belgedeki tasarım tarifleri bu görsellere göre güncellendi; çelişki varsa görseller geçerli.
-**İlgili belgeler:** `docs/BRUNO_ZIP_Sanat_Yonetimi.md` (Style Lock, karakter kilitleri), `docs/BRUNO_ZIP_S01_Mini_Seri_Senaryo.md` (Sezon 1: 10 × 90 sn), `docs/BRUNO_ZIP_S01E01_PANKEK_PROTOKOLU_Uretim_Paketi.md` (Bölüm 1 üretim paketi).
+**İlgili belgeler:** `BRUNO_ZIP_Sanat_Yonetimi.md` (Style Lock, karakter kilitleri), `../BRUNO_ZIP_S01_V1/BRUNO_ZIP_S01_Mini_Seri_Senaryo.md` (Sezon 1: 10 × 90 sn), `../BRUNO_ZIP_S01_V1/PAKETLER/BRUNO_ZIP_S01E01_PANKEK_PROTOKOLU_Uretim_Paketi.md` (Bölüm 1 üretim paketi).
 **Format:** 3D, diyalogsuz fiziksel komedi. Ana kopya 16:9; her plan dikey 9:16 kırpmaya uygun kompoze edilir (Reels, Shorts, TikTok). 7 dakikalık bölümler + 20–40 saniyelik dikey kesitler.
 **Hedef kitle:** 4–9 yaş ve aile izlemesi. Global yayın: konuşma yok, ekranda yazı yok.
 **Slogan:** Big Trouble. Tiny Genius.
@@ -216,7 +216,7 @@ Bu değerler 3D animatörler için yazıldı. AI video araçlarında doğrudan k
 
 **Logline:** Zip, Bruno'nun kutsal pankek törenini kıyıya vuran bir tenis topu makinesiyle "otomatikleştirir". Gemi-ev pankek yağmuruna, ada da bir martı ziyafetine dönüşür.
 
-Sezon 1 mini serisinin ilk bölümü: 90 saniye. Senaryo `docs/BRUNO_ZIP_S01_Mini_Seri_Senaryo.md`, üretim paketi `docs/BRUNO_ZIP_S01E01_PANKEK_PROTOKOLU_Uretim_Paketi.md`.
+Sezon 1 mini serisinin ilk bölümü: 90 saniye. Senaryo `../BRUNO_ZIP_S01_V1/BRUNO_ZIP_S01_Mini_Seri_Senaryo.md`, üretim paketi `../BRUNO_ZIP_S01_V1/PAKETLER/BRUNO_ZIP_S01E01_PANKEK_PROTOKOLU_Uretim_Paketi.md`.
 
 ---
 
@@ -252,7 +252,7 @@ Sezon 1 mini serisinin ilk bölümü: 90 saniye. Senaryo `docs/BRUNO_ZIP_S01_Min
 
 ## 11 · Sezon 1: "SPİRAL" mini serisi
 
-10 × 90 saniyelik, tek başına Short olarak da birleşince 14 dakikalık tek bir bölüm olarak da çalışan mini seri. Senaryolar: `docs/BRUNO_ZIP_S01_Mini_Seri_Senaryo.md`.
+10 × 90 saniyelik, tek başına Short olarak da birleşince 14 dakikalık tek bir bölüm olarak da çalışan mini seri. Senaryolar: `../BRUNO_ZIP_S01_V1/BRUNO_ZIP_S01_Mini_Seri_Senaryo.md`.
 
 | # | Bölüm | Konu |
 |---|---|---|
@@ -283,7 +283,7 @@ Yan Shorts fikirleri (sezon arasında, düşük maliyetli): Krank'ın Kabuğu, P
 
 ## 13 · STYLE LOCK ve karakter kilitleri
 
-Güncel STYLE LOCK, NEGATIVE ve karakter kilitleri Sanat Yönetimi Paketi'nde tutuluyor: `docs/BRUNO_ZIP_Sanat_Yonetimi.md`, 2. ve 3. bölümler. Tek kaynak orası. Kilitler değişirse yalnızca orada güncellenir.
+Güncel STYLE LOCK, NEGATIVE ve karakter kilitleri Sanat Yönetimi Paketi'nde tutuluyor: `BRUNO_ZIP_Sanat_Yonetimi.md`, 2. ve 3. bölümler. Tek kaynak orası. Kilitler değişirse yalnızca orada güncellenir.
 
 ---
 
