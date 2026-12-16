@@ -12,6 +12,7 @@ Bu belgeler ilk olarak `mozhemusic-afk/aztec-404` deposunda geliştirildi ve bur
 |---|---|
 | Herhangi bir yaratıcı, senaryo veya üretim işi | [Master System Prompt V5](docs/BRUNO_ZIP_MASTER_SYSTEM_PROMPT_V5.md) (bağlayıcı, CANON) |
 | Karakter, gag, süreklilik veya icat kontrolü | [Canon seti](docs/BRUNO_ZIP_CANON/00_README_Canon_Yonetimi.md) |
+| Üretim prompt'u yazmak (kamera akışı, format) | [Cinematic Camera Flow](docs/BRUNO_ZIP_CANON/06_Cinematic_Camera_Flow.md) |
 | E04–E10 üretimi | [S01 V4](docs/BRUNO_ZIP_S01_V4/README.md) ve `PAKETLER/` |
 | Bağımsız ve özel bölümler | [Universe](docs/BRUNO_ZIP_UNIVERSE/README.md) |
 | Üretim paketini senaryodan yeniden üretmek | [Paket üreticisi](tools/bruno_zip_builder/README.md) |
@@ -71,6 +72,7 @@ E01–E03'ün uzun (4–5 dk) hâlleri V3 senaryosunda durur: [V3 E01–E05](doc
 - [03_Continuity_Ledger_S01.md](docs/BRUNO_ZIP_CANON/03_Continuity_Ledger_S01.md): Sezon 1 süreklilik defteri (V5 §25)
 - [04_Invention_Library.md](docs/BRUNO_ZIP_CANON/04_Invention_Library.md): icat kütüphanesi (V5 §09)
 - [05_Episode_Library_S01.md](docs/BRUNO_ZIP_CANON/05_Episode_Library_S01.md): Sezon 1 bölüm kütüphanesi (V5 §27)
+- [06_Cinematic_Camera_Flow.md](docs/BRUNO_ZIP_CANON/06_Cinematic_Camera_Flow.md): Sinematik Kamera Akışı, 30 sn'lik partların saniye saniye kamera planı ve 16 başlıklı üretim prompt'u formatı (yeni paketlerde zorunlu)
 
 ### Seri geneli · `docs/BRUNO_ZIP_SERI/`
 

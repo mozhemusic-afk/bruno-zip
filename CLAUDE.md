@@ -18,3 +18,4 @@
   - Filtreye takılabilecek kelimelerden kaçın.
   - Zaman efektlerini prompt'a yazma (ters oynatma, ağır çekim, hızlandırma). Bunlar CapCut'ta yapılır.
   - Her part 30 sn = 3 sahne × 10 sn.
+  - Yeni üretim paketlerinde `docs/BRUNO_ZIP_CANON/06_Cinematic_Camera_Flow.md` zorunludur: her part 16 başlıklı formatta, saniye saniye kamera akışıyla yazılır (her 10 sn'lik sahne 2–4 plan). Prompt'ta müzik yok; müzik ve zaman efektleri CapCut notlarına yazılır.
