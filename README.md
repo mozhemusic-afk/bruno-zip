@@ -13,7 +13,7 @@ Bu belgeler ilk olarak `mozhemusic-afk/aztec-404` deposunda geliştirildi ve bur
 | Herhangi bir yaratıcı, senaryo veya üretim işi | [Master System Prompt V5](docs/BRUNO_ZIP_MASTER_SYSTEM_PROMPT_V5.md) (bağlayıcı, CANON) |
 | Karakter, gag, süreklilik veya icat kontrolü | [Canon seti](docs/BRUNO_ZIP_CANON/00_README_Canon_Yonetimi.md) |
 | Üretim prompt'u yazmak (kamera akışı, format) | [Cinematic Camera Flow](docs/BRUNO_ZIP_CANON/06_Cinematic_Camera_Flow.md) |
-| E04–E10 üretimi | [S01 V4](docs/BRUNO_ZIP_S01_V4/README.md) ve `PAKETLER/` |
+| E04–E10 üretimi | Senaryo: [S01 V4](docs/BRUNO_ZIP_S01_V4/README.md) · Paket: [S01 V5](docs/BRUNO_ZIP_S01_V5/README.md) (yeni kamera formatı, onay bekliyor) veya V4 `PAKETLER/` |
 | Bağımsız ve özel bölümler | [Universe](docs/BRUNO_ZIP_UNIVERSE/README.md) |
 | Üretim paketini senaryodan yeniden üretmek | [Paket üreticisi](tools/bruno_zip_builder/README.md) |
 
@@ -33,10 +33,12 @@ docs/
     PAKETLER/
   BRUNO_ZIP_S01_V4/                Sezon 1 V4 (E04–E10 güncel, CANON)
     PAKETLER/
+  BRUNO_ZIP_S01_V5/                Sezon 1 V5 üretim paketleri (E04–E10, Sinematik Kamera Akışı; onay bekliyor)
+    PAKETLER/
   BRUNO_ZIP_UNIVERSE/              Evren belgeleri (K–O) ve bağımsız bölümler
     PAKETLER/
 tools/
-  bruno_zip_builder/               Senaryodan HappyWan üretim paketi üreten betikler (V3, V4)
+  bruno_zip_builder/               Senaryodan HappyWan üretim paketi üreten betikler (V3, V4, V5)
 ```
 
 Kural: Her sürüm kendi klasöründe durur ve eski sürümler silinmez. Yeni bir revizyon yeni bir klasör (`..._V5/` gibi) olarak açılır. Bölüm üretim paketleri her zaman ilgili sürümün `PAKETLER/` alt klasörüne konur.
@@ -107,6 +109,11 @@ E01–E03'ün uzun (4–5 dk) hâlleri V3 senaryosunda durur: [V3 E01–E05](doc
 
 - E04–E10 senaryoları (`S01E0N_..._Senaryo_V4.md`) ve `PAKETLER/` altında üretim paketleri. Bağlantılar yukarıdaki sürüm tablosunda.
 
+
+### Sezon 1 V5 üretim paketleri (onay bekliyor) · `docs/BRUNO_ZIP_S01_V5/` ([README](docs/BRUNO_ZIP_S01_V5/README.md))
+
+- E04–E10 için `PAKETLER/` altında V4 senaryolarından, Sinematik Kamera Akışı formatında yeniden yazılmış HappyWan paketleri. Senaryo değişmedi.
+
 ### Universe · `docs/BRUNO_ZIP_UNIVERSE/` ([README](docs/BRUNO_ZIP_UNIVERSE/README.md))
 
 - [K_Universe_Architecture.md](docs/BRUNO_ZIP_UNIVERSE/K_Universe_Architecture.md): evren mimarisi
@@ -119,6 +126,7 @@ E01–E03'ün uzun (4–5 dk) hâlleri V3 senaryosunda durur: [V3 E01–E05](doc
 ### Araçlar · `tools/bruno_zip_builder/` ([README](tools/bruno_zip_builder/README.md))
 
 - `tools/bruno_zip_builder/v4/s4pkg.py` + `v4/eps/e04.py` … `e10.py`: V4 üretim paketlerini üretir
+- `tools/bruno_zip_builder/v5/s5pkg.py`: V4 verisinden V5 paketlerini (Sinematik Kamera Akışı) üretir
 - `tools/bruno_zip_builder/v3/s3pkg.py` + `v3/eps/e04.py` … `e10.py`: V3 üretim paketlerini üretir
 
 Depo kökünden:

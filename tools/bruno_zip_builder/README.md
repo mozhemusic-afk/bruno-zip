@@ -9,6 +9,11 @@ V4 (güncel, CANON):
 python3 tools/bruno_zip_builder/v4/s4pkg.py tools/bruno_zip_builder/v4/eps/e*.py
 ```
 
+V5 (Sinematik Kamera Akışı; V4 bölüm verisini kullanır, çıktı `docs/BRUNO_ZIP_S01_V5/PAKETLER/`):
+```bash
+python3 tools/bruno_zip_builder/v5/s5pkg.py tools/bruno_zip_builder/v4/eps/e*.py
+```
+
 V3 (arşiv):
 ```bash
 python3 tools/bruno_zip_builder/v3/s3pkg.py tools/bruno_zip_builder/v3/eps/e*.py
@@ -22,6 +27,7 @@ python3 tools/bruno_zip_builder/v3/s3pkg.py tools/bruno_zip_builder/v3/eps/e*.py
 - `v3/eps/eNN.py`: Bölüm başına İngilizce sahne prompt'ları, mekân ve prop tanımları, CapCut notları, YouTube paketi.
 - `v4/s4pkg.py`: V4 senaryolarını (V5 §30 biçimi) okur; V3'ün ortak metinlerini kullanır.
 - `v4/eps/eNN.py`: Önce aynı bölümün V3 modülünü yükler, sonra değişen partları ve alanları yeniden tanımlar.
+- `v5/s5pkg.py`: V4 verisini okur; her sahnenin vuruşlarından kamera planlarını kurallarla seçer (V4 kadrajı, olay fiilleri, partın tempo karakteri) ve 16 başlıklı formatı yazar. Plan kuralları `pick()` içinde, tempo tablosu `TEMPO` içinde.
 
 ## Kontroller
 
