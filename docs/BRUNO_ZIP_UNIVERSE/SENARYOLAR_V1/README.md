@@ -16,8 +16,9 @@ Seçim: `../O_Content_Release_Roadmap.md` §3'te Paskalya 2027'den Ağustos 2027
 | S04 | BEACH VOLLEYBALL · Plaj Voleybolu | S · 90 sn | 3 | SC | 14 Tem 2027 | [03](03_Senaryo_S04_G03_F01.md) |
 | G03 | ISLAND ROYALE · Ada Royale | L · 150 sn | 5 | SC | 28 Tem 2027 | [03](03_Senaryo_S04_G03_F01.md) |
 | F01 | THE TREASURE MAP · Hazine Haritası | L · 150 sn | 5 | AU (kitap) | 11 Ağu 2027 | [03](03_Senaryo_S04_G03_F01.md) |
+| C01 | LAST PAW STANDING · Son Kalan Kazanır (yeni konsept, yarışma şovu tarzı) | XL · 180 sn | 6 | SC | Öneri: Eylül 2027 | [04](04_Senaryo_C01_LAST_PAW_STANDING.md) |
 
-Toplam: 39 part, 117 sahne, yaklaşık 19,5 dakika.
+Toplam: 45 part, 135 sahne, yaklaşık 22,5 dakika. C01 kütüphanede olmayan yeni bir konsepttir (kullanıcı isteği, 17.12.2026).
 
 ## Her bölümde
 
@@ -31,7 +32,7 @@ Toplam: 39 part, 117 sahne, yaklaşık 19,5 dakika.
 - Oyun, film, turnuva adı yok; yalnız tür terimleri.
 - Bruno hiçbir sahnede bilincini kaybetmez; uyku ve dinlenme sahnelerinde gözleri açık yazıldı.
 - Bruno yüzemez: suda hep simitli ve bel hizasını geçmez (S08, X06, G03).
-- Peanut kullanılmadı. Snooze yalnız tepki ve C-plot (X06, G03); çözüm getirmez.
+- Peanut yalnız C01'de, 2 partta (P3–P4). Snooze yalnız tepki ve C-plot (X06, G03); çözüm getirmez.
 - Volkan kullanılmadı. Alternatif dünyalar N §3.5 (uzay) ve N §3.7 (korsan) kurallarına uyar: silah ve kafatası yok, kafa bandı ve gözlük hep görünür.
 - Ağır çekim ve hızlandırma yalnız CapCut notu olarak geçer (S04 hook, X06 montaj); prompt'a yazılmaz.
 
