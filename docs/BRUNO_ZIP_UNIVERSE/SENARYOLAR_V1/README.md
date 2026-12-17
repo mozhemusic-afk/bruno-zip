@@ -17,8 +17,10 @@ Seçim: `../O_Content_Release_Roadmap.md` §3'te Paskalya 2027'den Ağustos 2027
 | G03 | ISLAND ROYALE · Ada Royale | L · 150 sn | 5 | SC | 28 Tem 2027 | [03](03_Senaryo_S04_G03_F01.md) |
 | F01 | THE TREASURE MAP · Hazine Haritası | L · 150 sn | 5 | AU (kitap) | 11 Ağu 2027 | [03](03_Senaryo_S04_G03_F01.md) |
 | C01 | LAST PAW STANDING · Son Kalan Kazanır (yeni konsept, yarışma şovu tarzı) | XL · 180 sn | 6 | SC | Öneri: Eylül 2027 | [04](04_Senaryo_C01_LAST_PAW_STANDING.md) |
+| G11 | TURBO ZIP (yeni konsept, hızlı koşu platform tarzı) | L · 150 sn | 5 | SC | Öneri: Ekim 2027 | [05](05_Senaryo_G11_F06.md) |
+| F06 | SUPER BRUNO · Süper Bruno | L · 150 sn | 5 | AU (çizgi roman) | Öneri | [05](05_Senaryo_G11_F06.md) |
 
-Toplam: 45 part, 135 sahne, yaklaşık 22,5 dakika. C01 kütüphanede olmayan yeni bir konsepttir (kullanıcı isteği, 17.12.2026).
+Toplam: 55 part, 165 sahne, yaklaşık 27,5 dakika. C01 ve G11 kütüphanede olmayan yeni konseptlerdir (kullanıcı isteği, 17.12.2026).
 
 ## Her bölümde
 
