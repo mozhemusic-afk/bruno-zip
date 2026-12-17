@@ -10,6 +10,10 @@ Bu paket, `../BRUNO_ZIP_S01_V2/` (Master Revision V2.0) belgelerine eklenen **Un
 | [N · Alternatif Dünya Stil Rehberi](N_Alternative_World_Style_Guide.md) | Kimlik değişmezleri; 9 dünyanın WORLD LOCK promptları; giriş ve çıkış kuralları; dönemsel katman; AU-QC |
 | [O · İçerik Yayın Yol Haritası](O_Content_Release_Roadmap.md) | Aralık 2026 için Plan A / B; S1 takvimi; 2027–2028 takvimi; playlistler; Shorts stratejisi; kapasite |
 
+## Yeni senaryolar (`SENARYOLAR_V1/`, onay bekliyor)
+
+Yol haritasındaki sıradaki 10 bölümün (X04, X08, S08, G06, F02, D02, X06, S04, G03, F01) sahne sahne senaryoları: [README](SENARYOLAR_V1/README.md).
+
 ## Üretim paketleri (`PAKETLER/`)
 
 Her paket S01E02 paketiyle aynı yapıda:

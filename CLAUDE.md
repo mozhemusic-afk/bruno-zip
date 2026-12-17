@@ -6,7 +6,7 @@
 - Seri geneli belgeler (Seri Kitabı, Sanat Yönetimi): `docs/BRUNO_ZIP_SERI/`.
 - Tüm materyalin indeksi: kök `README.md`. Yeni sürüm yeni klasörde açılır; bölüm paketleri o sürümün `PAKETLER/` klasörüne konur.
 - Canon seti: `docs/BRUNO_ZIP_CANON/` (Character Bible, Running Gag Registry, Continuity Ledger, Invention Library, Episode Library).
-- Evren ve bağımsız bölümler: `docs/BRUNO_ZIP_UNIVERSE/` (L = Episode Library).
+- Evren ve bağımsız bölümler: `docs/BRUNO_ZIP_UNIVERSE/` (L = Episode Library). Yeni bağımsız bölüm senaryoları: `docs/BRUNO_ZIP_UNIVERSE/SENARYOLAR_V1/` (PROPOSED). Sezon 2 taslağı: `docs/BRUNO_ZIP_S02_V1/` (PROPOSED).
 - Üretim paketi üreticisi: `tools/bruno_zip_builder/` (kullanım README'de).
 - Bruno hiçbir sahnede bilincini kaybetmez (bayılma yok; gözler açık).
 - Karakter isimleri yalnız İngilizce. Örnekler: Peanut (su samuru), Snooze (tembel hayvan), Rex/Biscuit/Pip (martılar), Sprout (bonsai), Krank (keşiş yengeci).
