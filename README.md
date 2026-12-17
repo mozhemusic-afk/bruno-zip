@@ -15,6 +15,7 @@ Bu belgeler ilk olarak `mozhemusic-afk/aztec-404` deposunda geliştirildi ve bur
 | Üretim prompt'u yazmak (kamera akışı, format) | [Cinematic Camera Flow](docs/BRUNO_ZIP_CANON/06_Cinematic_Camera_Flow.md) |
 | E04–E10 üretimi | Senaryo: [S01 V4](docs/BRUNO_ZIP_S01_V4/README.md) · Paket: [S01 V5](docs/BRUNO_ZIP_S01_V5/README.md) (yeni kamera formatı, onay bekliyor) veya V4 `PAKETLER/` |
 | Bağımsız ve özel bölümler | [Universe](docs/BRUNO_ZIP_UNIVERSE/README.md) · Yeni 10 senaryo: [Universe Senaryolar V1](docs/BRUNO_ZIP_UNIVERSE/SENARYOLAR_V1/README.md) (onay bekliyor) |
+| Tanıtım Shorts (45 sn, dikey) | [Pankek Yolculuğu](docs/BRUNO_ZIP_SERI/TANITIM/PROMO_Shorts_45sn_Pankek_Yolculugu_V1.md) (onay bekliyor) |
 | Sezon 2 taslağı | [S02 V1 sezon planı](docs/BRUNO_ZIP_S02_V1/00_Sezon_2_Plani.md) (öneri, onay bekliyor) |
 | Üretim paketini senaryodan yeniden üretmek | [Paket üreticisi](tools/bruno_zip_builder/README.md) |
 
