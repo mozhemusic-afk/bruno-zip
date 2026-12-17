@@ -9,6 +9,7 @@ Bu klasör, Master System Prompt V5.0 §05'te sayılan bibleların BRUNO & ZIP i
 | `03_Continuity_Ledger_S01.md` | Continuity Bible / Ledger |
 | `04_Invention_Library.md` | Invention Library + Prop Library |
 | `05_Episode_Library_S01.md` | Episode Archive / Episode Library (§27) |
+| `06_Cinematic_Camera_Flow.md` | §22 Sinematografi + §31 AI Production Package (16.12.2026 standardı) |
 
 ## Statü sistemi (§05)
 
@@ -40,6 +41,7 @@ En üstteki kaynak geçerlidir:
 | Ç6 | Krank'ın E03 kabuğu | V3 E03: çay fincanı · V2 özeti: tost makinesi → çay fincanı | **CANON: çay fincanı** (V3). |
 | Ç7 | Kollukların yeri (E07 sonu) | V3 E07 9C: kumda unutuldu · V3 E08: duvarda | **V4:** Zip kollukları E07 P9'da duvara asar. E10'da payoff olarak kullanılır. |
 | Ç8 | Referans yapımlar | Seri Kitabı §14 ve V5 §02 | Yalnız iç teknik referans. Yayın metinlerinde (YouTube) adları geçmez. CANON. |
+| Ç9 | Part içi kamera | V4 paketleri: 3 sahne, sahne içinde kamera sabit · 16.12.2026 talimatı: partta 6–12 plan, saniye saniye kamera akışı | **CANON (yeni paketler):** 3 × 10 sn yapısı kalır, her sahne 2–4 plana bölünür. Prompt'ta müzik yok, ağır çekim yok (CapCut). V2–V4 paketleri değiştirilmedi. Ayrıntı: `06_Cinematic_Camera_Flow.md`. |
 
 ## UNKNOWN (doğrulanmadı)
 

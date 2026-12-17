@@ -12,8 +12,11 @@ Bu belgeler ilk olarak `mozhemusic-afk/aztec-404` deposunda geliştirildi ve bur
 |---|---|
 | Herhangi bir yaratıcı, senaryo veya üretim işi | [Master System Prompt V5](docs/BRUNO_ZIP_MASTER_SYSTEM_PROMPT_V5.md) (bağlayıcı, CANON) |
 | Karakter, gag, süreklilik veya icat kontrolü | [Canon seti](docs/BRUNO_ZIP_CANON/00_README_Canon_Yonetimi.md) |
-| E04–E10 üretimi | [S01 V4](docs/BRUNO_ZIP_S01_V4/README.md) ve `PAKETLER/` |
-| Bağımsız ve özel bölümler | [Universe](docs/BRUNO_ZIP_UNIVERSE/README.md) |
+| Üretim prompt'u yazmak (kamera akışı, format) | [Cinematic Camera Flow](docs/BRUNO_ZIP_CANON/06_Cinematic_Camera_Flow.md) |
+| E04–E10 üretimi | Senaryo: [S01 V4](docs/BRUNO_ZIP_S01_V4/README.md) · Paket: [S01 V5](docs/BRUNO_ZIP_S01_V5/README.md) (yeni kamera formatı, onay bekliyor) veya V4 `PAKETLER/` |
+| Bağımsız ve özel bölümler | [Universe](docs/BRUNO_ZIP_UNIVERSE/README.md) · Yeni 10 senaryo: [Universe Senaryolar V1](docs/BRUNO_ZIP_UNIVERSE/SENARYOLAR_V1/README.md) (onay bekliyor) |
+| Tanıtım Shorts (45 sn, dikey) | [Pankek Yolculuğu](docs/BRUNO_ZIP_SERI/TANITIM/PROMO_Shorts_45sn_Pankek_Yolculugu_V1.md) (onay bekliyor) |
+| Sezon 2 taslağı | [S02 V1 sezon planı](docs/BRUNO_ZIP_S02_V1/00_Sezon_2_Plani.md) (öneri, onay bekliyor) |
 | Üretim paketini senaryodan yeniden üretmek | [Paket üreticisi](tools/bruno_zip_builder/README.md) |
 
 ## Klasör yapısı
@@ -32,10 +35,14 @@ docs/
     PAKETLER/
   BRUNO_ZIP_S01_V4/                Sezon 1 V4 (E04–E10 güncel, CANON)
     PAKETLER/
+  BRUNO_ZIP_S01_V5/                Sezon 1 V5 üretim paketleri (E04–E10, Sinematik Kamera Akışı; onay bekliyor)
+    PAKETLER/
+  BRUNO_ZIP_S02_V1/                Sezon 2 "VOLKAN" plan ve senaryo taslağı (öneri)
   BRUNO_ZIP_UNIVERSE/              Evren belgeleri (K–O) ve bağımsız bölümler
     PAKETLER/
+    SENARYOLAR_V1/                 10 yeni bağımsız bölüm senaryosu (öneri)
 tools/
-  bruno_zip_builder/               Senaryodan HappyWan üretim paketi üreten betikler (V3, V4)
+  bruno_zip_builder/               Senaryodan HappyWan üretim paketi üreten betikler (V3, V4, V5)
 ```
 
 Kural: Her sürüm kendi klasöründe durur ve eski sürümler silinmez. Yeni bir revizyon yeni bir klasör (`..._V5/` gibi) olarak açılır. Bölüm üretim paketleri her zaman ilgili sürümün `PAKETLER/` alt klasörüne konur.
@@ -71,6 +78,7 @@ E01–E03'ün uzun (4–5 dk) hâlleri V3 senaryosunda durur: [V3 E01–E05](doc
 - [03_Continuity_Ledger_S01.md](docs/BRUNO_ZIP_CANON/03_Continuity_Ledger_S01.md): Sezon 1 süreklilik defteri (V5 §25)
 - [04_Invention_Library.md](docs/BRUNO_ZIP_CANON/04_Invention_Library.md): icat kütüphanesi (V5 §09)
 - [05_Episode_Library_S01.md](docs/BRUNO_ZIP_CANON/05_Episode_Library_S01.md): Sezon 1 bölüm kütüphanesi (V5 §27)
+- [06_Cinematic_Camera_Flow.md](docs/BRUNO_ZIP_CANON/06_Cinematic_Camera_Flow.md): Sinematik Kamera Akışı, 30 sn'lik partların saniye saniye kamera planı ve 16 başlıklı üretim prompt'u formatı (yeni paketlerde zorunlu)
 
 ### Seri geneli · `docs/BRUNO_ZIP_SERI/`
 
@@ -105,6 +113,11 @@ E01–E03'ün uzun (4–5 dk) hâlleri V3 senaryosunda durur: [V3 E01–E05](doc
 
 - E04–E10 senaryoları (`S01E0N_..._Senaryo_V4.md`) ve `PAKETLER/` altında üretim paketleri. Bağlantılar yukarıdaki sürüm tablosunda.
 
+
+### Sezon 1 V5 üretim paketleri (onay bekliyor) · `docs/BRUNO_ZIP_S01_V5/` ([README](docs/BRUNO_ZIP_S01_V5/README.md))
+
+- E04–E10 için `PAKETLER/` altında V4 senaryolarından, Sinematik Kamera Akışı formatında yeniden yazılmış HappyWan paketleri. Senaryo değişmedi.
+
 ### Universe · `docs/BRUNO_ZIP_UNIVERSE/` ([README](docs/BRUNO_ZIP_UNIVERSE/README.md))
 
 - [K_Universe_Architecture.md](docs/BRUNO_ZIP_UNIVERSE/K_Universe_Architecture.md): evren mimarisi
@@ -112,11 +125,18 @@ E01–E03'ün uzun (4–5 dk) hâlleri V3 senaryosunda durur: [V3 E01–E05](doc
 - [M_Special_Episodes_Development.md](docs/BRUNO_ZIP_UNIVERSE/M_Special_Episodes_Development.md): özel bölüm geliştirme
 - [N_Alternative_World_Style_Guide.md](docs/BRUNO_ZIP_UNIVERSE/N_Alternative_World_Style_Guide.md): alternatif dünya stil rehberi
 - [O_Content_Release_Roadmap.md](docs/BRUNO_ZIP_UNIVERSE/O_Content_Release_Roadmap.md): yayın yol haritası
-- `PAKETLER/`: Banana Heist, Block Island, Coconut Cup, Island Kart, Christmas in Paradise, Midnight Mayhem, Trick or Switch
+- `PAKETLER/`: Banana Heist, Block Island, Coconut Cup, Island Kart, Christmas in Paradise, Midnight Mayhem, Trick or Switch; Turbo Zip (V5 kamera formatı, onay bekliyor)
+- [SENARYOLAR_V1/](docs/BRUNO_ZIP_UNIVERSE/SENARYOLAR_V1/README.md) (onay bekliyor): X04, X08, S08, G06, F02, D02, X06, S04, G03, F01 senaryoları
+
+### Sezon 2 taslağı (öneri) · `docs/BRUNO_ZIP_S02_V1/`
+
+- [00_Sezon_2_Plani.md](docs/BRUNO_ZIP_S02_V1/00_Sezon_2_Plani.md): "VOLKAN" sezon planı
+- [01_Senaryo_E01-E05.md](docs/BRUNO_ZIP_S02_V1/01_Senaryo_E01-E05.md), [02_Senaryo_E06-E10.md](docs/BRUNO_ZIP_S02_V1/02_Senaryo_E06-E10.md): sahne sahne senaryolar
 
 ### Araçlar · `tools/bruno_zip_builder/` ([README](tools/bruno_zip_builder/README.md))
 
 - `tools/bruno_zip_builder/v4/s4pkg.py` + `v4/eps/e04.py` … `e10.py`: V4 üretim paketlerini üretir
+- `tools/bruno_zip_builder/v5/s5pkg.py`: V4 verisinden V5 paketlerini (Sinematik Kamera Akışı) üretir
 - `tools/bruno_zip_builder/v3/s3pkg.py` + `v3/eps/e04.py` … `e10.py`: V3 üretim paketlerini üretir
 
 Depo kökünden:
