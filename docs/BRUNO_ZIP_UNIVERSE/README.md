@@ -35,3 +35,4 @@ Her paket S01E02 paketiyle aynı yapıda:
 | [SP-X01 CHRISTMAS IN PARADISE](PAKETLER/SP-X01_CHRISTMAS_IN_PARADISE_Uretim_Paketi.md) | 3:04 (kompakt 2:04) | 6 |
 | [SP-X02 MIDNIGHT MAYHEM](PAKETLER/SP-X02_MIDNIGHT_MAYHEM_Uretim_Paketi.md) | 2:34 (kompakt 2:04 / 1:34) | 5 |
 | [SP-X03 TRICK OR SWITCH](PAKETLER/SP-X03_TRICK_OR_SWITCH_Uretim_Paketi.md) | 2:34 | 5 |
+| [SA-G11 TURBO ZIP](PAKETLER/SA-G11_TURBO_ZIP_Uretim_Paketi_V5.md) · V5, Sinematik Kamera Akışı, onay bekliyor | 2:30 | 5 |

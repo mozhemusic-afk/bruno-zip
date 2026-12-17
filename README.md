@@ -124,7 +124,7 @@ E01–E03'ün uzun (4–5 dk) hâlleri V3 senaryosunda durur: [V3 E01–E05](doc
 - [M_Special_Episodes_Development.md](docs/BRUNO_ZIP_UNIVERSE/M_Special_Episodes_Development.md): özel bölüm geliştirme
 - [N_Alternative_World_Style_Guide.md](docs/BRUNO_ZIP_UNIVERSE/N_Alternative_World_Style_Guide.md): alternatif dünya stil rehberi
 - [O_Content_Release_Roadmap.md](docs/BRUNO_ZIP_UNIVERSE/O_Content_Release_Roadmap.md): yayın yol haritası
-- `PAKETLER/`: Banana Heist, Block Island, Coconut Cup, Island Kart, Christmas in Paradise, Midnight Mayhem, Trick or Switch
+- `PAKETLER/`: Banana Heist, Block Island, Coconut Cup, Island Kart, Christmas in Paradise, Midnight Mayhem, Trick or Switch; Turbo Zip (V5 kamera formatı, onay bekliyor)
 - [SENARYOLAR_V1/](docs/BRUNO_ZIP_UNIVERSE/SENARYOLAR_V1/README.md) (onay bekliyor): X04, X08, S08, G06, F02, D02, X06, S04, G03, F01 senaryoları
 
 ### Sezon 2 taslağı (öneri) · `docs/BRUNO_ZIP_S02_V1/`
